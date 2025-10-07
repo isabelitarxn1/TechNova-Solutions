@@ -1,0 +1,215 @@
+/* Variables base */
+:root {
+  --brand: #fa812e;
+  --ink: #0f172a;
+  --muted: #6b7280;
+}
+
+/* Tipografía */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Inter, Arial,
+    sans-serif;
+  color: var(--ink);
+}
+
+/* Nav */
+.nav-link.active {
+  color: #fd7e14 !important;
+  font-weight: 600;
+}
+
+/* Hero */
+header .lead {
+  color: var(--muted);
+}
+
+/* Cards: efecto sutil */
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* CTA gradient */
+.cta-gradient {
+  background: linear-gradient(90deg, #ff7a2f 0%, #ff9f61 100%);
+  color: #fff;
+}
+
+/* Footer */
+.hover-light:hover {
+  color: #fff !important;
+}
+
+.login-btn {
+  background-color: #f27c2c;
+  border: none;
+  /* border: 1px solid red; */
+}
+
+.login-title {
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.login-container {
+  /* justify-content: space-around; */
+  margin: 150px auto 0 auto;
+  max-width: 300px;
+  /* margin-top: 150px; */
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 40px 35px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* space between inputs and button */
+}
+
+input {
+  font-size: 16px;
+  padding: 10px;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+}
+
+.login-btn {
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#alertBox {
+  margin-top: 15px;
+}
+
+#carouselServicios .card {
+  max-width: 240px;
+  margin: 0 auto;
+}
+
+#carouselServicios .card-img-top {
+  height: 160px;
+  object-fit: contain;
+  padding: 8px;
+}
+
+/* === Hover para las tarjetas de servicios === */
+.card:hover {
+  transform: translateY(-5px); /* pequeño desplazamiento hacia arriba */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* sombra más intensa */
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.card img {
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05); /* zoom leve al icono */
+}
+
+.card:hover {
+  border: 1px solid #fd7e14; /* naranja Bootstrap */
+  background-color: #fff9f4;
+}
+
+/* Centrado de imagen en la tarjeta */
+.card img {
+  display: block;
+  margin: 0 auto; /* centrado horizontal */
+  max-width: 80px; /* tamaño máximo para que no se vean enormes */
+  height: auto;
+  margin-top: 20px;
+  transition: transform 0.3s ease; /* mantiene efecto hover */
+}
+
+/* Centrado vertical del contenido completo si deseas mayor precisión */
+.card-body {
+  text-align: center;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Botón naranja personalizado */
+.btn-orange {
+  background-color: #fd7e14; /* naranja Bootstrap */
+  color: white;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-orange:hover {
+  background-color: #e56700; /* naranja más oscuro */
+  color: white;
+}
+
+.nav-link.active,
+.nav-link:hover,
+.nav-link:focus {
+  color: #fd7e14 !important; /* tono naranja uniforme */
+  font-weight: 600;
+}
+
+.icon-orange {
+  color: #fd7e14 !important;
+}
+
+.table-admin th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.table-admin td {
+  vertical-align: middle;
+}
+
+.table-admin tbody tr:hover {
+  background-color: #f1f1f1;
+  transition: background-color 0.3s ease;
+}
+
+.badge-activo {
+  background-color: #198754;
+  color: white;
+  padding: 0.4em 0.8em;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+.badge-inactivo {
+  background-color: #6c757d;
+  color: white;
+  padding: 0.4em 0.8em;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+/* === Color institucional para íconos === */
+.contact-icon {
+  color: #fd7e14 !important;
+  font-size: 1.1rem;
+}
+
+/* === Botón naranja personalizado === */
+.btn-orange {
+  background-color: #fd7e14;
+  color: white;
+  font-weight: 500;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-orange:hover {
+  background-color: #e56700;
+  color: white;
+}

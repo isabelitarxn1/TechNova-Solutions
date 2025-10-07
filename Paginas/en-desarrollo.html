@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Página en desarrollo</title>
+    <style>
+      :root {
+        --accent: #fd7e14;
+        --text: #333;
+        --muted: #666;
+        --bg: #fff;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Inter", system-ui, sans-serif;
+        background-color: var(--bg);
+        color: var(--text);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+      }
+
+      .contenedor {
+        text-align: center;
+        padding: 40px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        max-width: 500px;
+      }
+
+      .spinner {
+        width: 80px;
+        height: 80px;
+        border: 8px solid rgba(0, 0, 0, 0.05);
+        border-top: 8px solid var(--accent);
+        border-radius: 50%;
+        animation: girar 1s linear infinite;
+        margin: 0 auto 20px auto;
+      }
+
+      @keyframes girar {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      h1 {
+        color: var(--accent);
+        font-size: 24px;
+        margin-bottom: 10px;
+      }
+
+      p {
+        color: var(--muted);
+        font-size: 16px;
+        margin-bottom: 20px;
+      }
+
+      .btn {
+        background-color: var(--accent);
+        color: #fff;
+        border: none;
+        padding: 10px 16px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: background 0.2s;
+      }
+
+      .btn:hover {
+        background-color: #e36d0f;
+      }
+
+      .nota {
+        margin-top: 16px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="contenedor">
+      <div class="spinner" aria-hidden="true"></div>
+      <h1>Esta página está en desarrollo 🚧</h1>
+      <p>
+        Estamos trabajando para ofrecerte una mejor experiencia. Por favor,
+        vuelve pronto.
+      </p>
+      <button class="btn" onclick="location.href='../index.html'">
+        Volver al inicio
+      </button>
+      <div class="nota">
+        Actualización estimada: <strong>próximamente</strong>
+      </div>
+    </div>
+  </body>
+</html>
